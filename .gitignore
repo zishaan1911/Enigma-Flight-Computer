@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+build-stm32/
+build_test_hw_out/
+*.exe
+*.obj
+*.o
+*.a
+*.map
+*.elf
+
+# Large generated CAD exports (regenerated via enigma_pcb_gen)
+hardware/out/3d/*.obj
+hardware/out/3d/*.step
