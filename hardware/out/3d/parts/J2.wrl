@@ -1,0 +1,9 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: J2 (U.FL-R-SMT-1)
+Transform {
+  translation 0.0000 0.0000 0.0945
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.9300 0.9200 0.8800 shininess 0.5800 } }
+    geometry Box { size 1.0236 1.0236 0.1890 }
+  } ]
+}
