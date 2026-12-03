@@ -1,0 +1,23 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: J7 (PinHeader_1x02_P2.54mm)
+Transform {
+  translation 0.0000 0.0000 0.4921
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.0850 0.0880 0.0980 shininess 0.4500 } }
+    geometry Box { size 2.0000 1.0000 0.9843 }
+  } ]
+}
+Transform {
+  translation -0.5000 0.0000 1.6732
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.9300 0.7400 0.2400 shininess 0.8400 } }
+    geometry Box { size 0.1772 0.1772 3.3465 }
+  } ]
+}
+Transform {
+  translation 0.5000 0.0000 1.6732
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.9300 0.7400 0.2400 shininess 0.8400 } }
+    geometry Box { size 0.1772 0.1772 3.3465 }
+  } ]
+}
