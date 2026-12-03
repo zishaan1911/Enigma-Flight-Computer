@@ -1,0 +1,16 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: L1 (XAL4020-222ME)
+Transform {
+  translation 0.0000 0.0000 0.3937
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.2200 0.2300 0.2500 shininess 0.4800 } }
+    geometry Box { size 1.5748 1.5748 0.7874 }
+  } ]
+}
+Transform {
+  translation 0.0000 0.0000 0.7933
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.6200 0.6300 0.6600 shininess 0.2500 } }
+    geometry Box { size 0.8661 0.1654 0.0079 }
+  } ]
+}
