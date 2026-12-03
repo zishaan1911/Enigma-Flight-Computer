@@ -1,0 +1,23 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: R2 (ERJ-8BWFR100V)
+Transform {
+  translation 0.0000 0.0000 0.1083
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.0850 0.0880 0.0980 shininess 0.6000 } }
+    geometry Box { size 0.6047 0.6299 0.2165 }
+  } ]
+}
+Transform {
+  translation -0.4661 0.0000 0.1083
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.7800 0.8000 0.8300 shininess 0.8200 } }
+    geometry Box { size 0.3276 0.6488 0.2252 }
+  } ]
+}
+Transform {
+  translation 0.4661 0.0000 0.1083
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.7800 0.8000 0.8300 shininess 0.8200 } }
+    geometry Box { size 0.3276 0.6488 0.2252 }
+  } ]
+}
