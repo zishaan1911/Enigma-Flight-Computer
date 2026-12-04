@@ -1,0 +1,16 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: U3 (ADXL375BCCZ)
+Transform {
+  translation 0.0000 0.0000 0.1969
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.0850 0.0880 0.0980 shininess 0.5200 } }
+    geometry Box { size 1.1811 1.9685 0.3937 }
+  } ]
+}
+Transform {
+  translation 0.0000 0.0000 0.3996
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.6200 0.6300 0.6600 shininess 0.2500 } }
+    geometry Box { size 0.7323 0.1260 0.0079 }
+  } ]
+}
