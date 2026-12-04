@@ -1,0 +1,16 @@
+#VRML V2.0 utf8
+# Enigma-01 1:1 3D Part: Y1 (ABM8G-8.000MHZ)
+Transform {
+  translation 0.0000 0.0000 0.0709
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.5600 0.3600 0.2000 shininess 0.5500 } }
+    geometry Box { size 1.2598 0.9843 0.1417 }
+  } ]
+}
+Transform {
+  translation 0.0000 0.0000 0.2087
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.9300 0.7400 0.2400 shininess 0.8200 } }
+    geometry Box { size 1.1591 0.9055 0.1339 }
+  } ]
+}
